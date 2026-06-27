@@ -1,0 +1,6 @@
+{
+  "name": "Python DJ Studio & Remixer",
+  "description": "A local Python-based Demucs stem separation and effects workstation with a high-fidelity real-time Web Audio companion app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
